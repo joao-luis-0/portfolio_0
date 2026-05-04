@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>João Luís - Projetos | Portfólio</title>
+    <link rel="stylesheet" href="style/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <!-- Header com Navegação (comum a todas as páginas) -->
+    <header class="header">
+        <nav class="nav">
+            <ul class="menu">
+                <li><a href="index.html">Início</a></li>
+                <li><a href="curriculo.html">Currículo</a></li>
+                <li><a href="projetos.html" class="active">Projetos</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Conteúdo Principal: Projetos -->
+    <main class="main-projetos">
+        <div class="container">
+            <!-- Título da Página -->
+            <section class="intro-section">
+                <h1>Projetos</h1>
+                <p>Aqui estão alguns dos meus projetos principais, demonstrando minhas habilidades em desenvolvimento de
+                    software e tecnologias relacionadas.</p>
+            </section>
+
+            <!-- Seção de Projetos -->
+            <section class="projetos-section">
+                <h2>Meus Projetos</h2>
+                <div style="margin-bottom:20px;">
+                    <label for="filtro">Filtrar projetos:</label>
+
+                    <select id="filtro" onchange="filtrarProjetos()">
+                        <option value="todos">Todos</option>
+                        <option value="tecnico">Técnico</option>
+                        <option value="graduacao">Graduação</option>
+                    </select>
+                </div>
+
+                <div class="projetos-grid" id="listaProjetos">
+
+                    <div class="projeto-card" data-categoria="tecnico">
+                        <h3>Projeto de Conclusão de Curso (Técnico).</h3>
+                        <p>O ScanViewTCC foi um projeto de TCC, no qual foi desenvolvido um sistema (site, aplicativo e
+                            hardware) para monitorar e controlar o acesso a laboratórios escolares, visando segurança e
+                            gestão eficiente dos equipamentos.</p>
+                        <p>Tecnologias: HTML/CSS, JavaScript e MySQL. React Native, Firebase, Arduino e C++.</p>
+                        <p>Minha Participação: Ao longo de todo o processo de desenvolvimento, fiquei responsável por
+                            toda documentação do projeto, por desenvolver a maior parte do aplicativo e uma parcela do
+                            site
+                            web.</p>
+                        <a href="https://github.com/ScanViewTCC" target="_blank" rel="noopener noreferrer"
+                            class="btn-projeto">Ver no GitHub</a>
+                    </div>
+
+                    <div class="projeto-card" data-categoria="graduacao">
+                        <h3>Projeto de API: Análise do Censo de 2022 (Graduação).</h3>
+                        <p>O projeto de API, está sendo desenvolvido pela equipe KOITECH, na qual faço parte, onde
+                            estamos trabalhando na análise de dados do censo de 2022 e transformando informações brutas
+                            em dados estratégicos, disponibilizando em um site pra visualização.</p>
+                        <p>Tecnologias: HTML/CSS, Google Colab, Python, Flask, Pandas, Matplotlib e Numpy.</p>
+                        <p>Minha Participação: Até o momento a minha participação no projeto, foi ficar responsável por
+                            uma parte do desenvolvimento do front-end do site e no back-end, na parte de análise de
+                            dados.</p>
+                        <a href="https://github.com/koitech-API" target="_blank" rel="noopener noreferrer"
+                            class="btn-projeto">Ver no GitHub</a>
+                    </div>
+                </div>
+            </section>
+
+            <section id="admin-area" style="margin-top:40px;">
+
+                <button onclick="acessarAdmin()">Área do administrador</button>
+
+                <div id="form-admin" style="display:none; margin-top:20px;">
+
+                    <h3>Adicionar novo projeto</h3>
+
+                    <input type="text" id="tituloProjeto" placeholder="Título do projeto"><br><br>
+
+                    <textarea id="descricaoProjeto" placeholder="Descrição"></textarea><br><br>
+
+                    <input type="text" id="tecnologiasProjeto" placeholder="Tecnologias"><br><br>
+
+                    <input type="text" id="linkProjeto" placeholder="Link GitHub"><br><br>
+
+                    <select id="categoriaProjeto">
+                        <option value="tecnico">Técnico</option>
+                        <option value="graduacao">Graduação</option>
+                    </select>
+
+                    <br><br>
+
+                    <button onclick="adicionarProjeto()">Adicionar Projeto</button>
+
+                </div>
+
+            </section>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <p>&copy; 2024 João Luís. Todos os direitos reservados.</p>
+    </footer>
+    <script src="js/script.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,56 @@
+{
+  "formacoes": [
+    {
+      "id": 1,
+      "titulo": "Desenvolvimento de Software Multiplataforma",
+      "instituicao": "Fatec São José dos Campos (2025 - 2028)"
+    },
+    {
+      "id": 2,
+      "titulo": "Ensino Médio Técnico em Desenvolvimento de Sistemas",
+      "instituicao": "ETEC Ilza Nascimento Pintus (Concluído em 2024)"
+    }
+  ],
+  "experiencias": [
+    {
+      "id": 1,
+      "cargo": "Estágio em TI",
+      "empresa": "Recovale Assessoria Educacional",
+      "periodo": "fev/2026 - Atual",
+      "descricao": "Atuação no Laboratório de Informática, suporte aos alunos e gestão do sistema de transmissão das aulas online."
+    },
+    {
+      "id": 2,
+      "cargo": "Jovem Aprendiz em TI",
+      "empresa": "Jacareí Transporte Urbano (JTU)",
+      "periodo": "mar/2025 a jul/2025",
+      "descricao": "Suporte técnico no setor de TI, assegurando a continuidade dos processos operacionais."
+    }
+  ],
+  "projetos": [
+    {
+      "id": 2,
+      "titulo": "Análise do Censo de 2022",
+      "descricao": "Análise de dados do censo 2022, transformando informações brutas em dados estratégicos.",
+      "tecnologias": "HTML/CSS, Google Colab, Python, Flask, Pandas, Matplotlib, Numpy",
+      "link": "https://github.com/koitech-API",
+      "categoria": "graduacao"
+    },
+    {
+      "id": 3,
+      "titulo": "Novo Projeto",
+      "descricao": "Descrição do projeto",
+      "tecnologias": "HTML, CSS, JS",
+      "link": "https://github.com/...",
+      "categoria": "tecnico"
+    },
+    {
+      "id": 4,
+      "titulo": "Novo Projeto",
+      "descricao": "Descrição do projeto",
+      "tecnologias": "HTML, CSS, JS",
+      "link": "https://github.com/...",
+      "categoria": "tecnico"
+    }
+  ]
+}
